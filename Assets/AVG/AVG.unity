@@ -5693,10 +5693,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
-    y: 0
-    width: 0.999544
-    height: 1
+    x: 0
+    y: 0.00049288943
+    width: 1
+    height: 0.9990142
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -27023,7 +27023,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17\uFF18\uFF19"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c061af2c0dd8a6149b0bb69d8c8e0944, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 1a9b3a36598ead846868821bbd52bfc5, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 13ea6840d397afd46ae07f4f2065aae2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -27089,7 +27089,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!114 &1523651723
@@ -27862,10 +27862,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
-    y: 0
-    width: 0.999544
-    height: 1
+    x: 0
+    y: 0.00049288943
+    width: 1
+    height: 0.9990142
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
