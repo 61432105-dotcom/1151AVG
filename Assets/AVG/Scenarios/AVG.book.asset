@@ -36,8 +36,8 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Character
+      - "\u59731(1)"
       - 
       - 
       - 
@@ -78,9 +78,16 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 19
+      strings:
+      - EndScenario
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/AVG/Scenarios/AVG.xls:Start
     type: 1
-    textLength: 86
+    textLength: 111
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: bb571552b4b141c4eb45e6983eef3458, type: 3}
     entityIndexTbl: 
@@ -114,9 +121,297 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u59731(1)"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u59731(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u59731\u8FD1(1)"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u59731\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u59732(1)"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u59732(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u59732\u8FD1(1)"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u59732\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u59733(1)"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u59733(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u59733\u8FD1(1)"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u59733\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u75371(1)"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75371(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u75371\u8FD1(1)"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75371\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - "\u75372(1)"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75372(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - "\u75372\u8FD1(1)"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75372\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - "\u75373(1)"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75373(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - "\u75373\u8FD1(1)"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75373\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - "\u914D1(1)"
+      - "\u856D\u96F6"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u914D1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - "\u914D1\u8FD1(1)"
+      - "\u856D\u96F6"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u914D1\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - "\u914D2(1)"
+      - "\u856D\u96F6"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u914D2(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - "\u914D2\u8FD1(1)"
+      - "\u856D\u96F6"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u914D2\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - "\u914D3(1)"
+      - "\u856D\u96F6"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u914D3(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings:
+      - "\u914D3\u8FD1(1)"
+      - "\u856D\u96F6"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u914D3\u8FD1(1)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/AVG/Scenarios/AVG.xls:Character
     type: 1
-    textLength: 166
+    textLength: 406
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: bb571552b4b141c4eb45e6983eef3458, type: 3}
   - rows:
@@ -486,8 +781,8 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Character
+      - "\u59731(1)"
       - 
       - 
       - 
@@ -528,8 +823,105 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 19
+      strings:
+      - EndScenario
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/AVG/Scenarios/AVG.xls:Start
     type: 1
-    textLength: 86
+    textLength: 111
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: bb571552b4b141c4eb45e6983eef3458, type: 3}
