@@ -55,8 +55,6 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - 
-      - "\u59731(1)"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -334,7 +332,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/AVG/Scenarios/AVG.xls:Character
     type: 1
-    textLength: 406
+    textLength: 401
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: bb571552b4b141c4eb45e6983eef3458, type: 3}
   - rows:
