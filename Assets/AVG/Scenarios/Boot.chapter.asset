@@ -54,7 +54,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .65
+      - 
+      - "\u59731_\u5E73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -68,9 +70,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .65
       - 
-      - "\u59731\u8FD1(1)"
+      - "\u59731\u8FD1_\u5E73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -84,9 +86,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - .65
       - 
-      - "\u59732(1)"
+      - "\u59732\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -102,7 +104,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u59732\u8FD1(1)"
+      - "\u59732\u8FD1\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -118,7 +120,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u59733(1)"
+      - "\u59733\u5BB3\u7F9E"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -134,7 +136,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u59733\u8FD1(1)"
+      - "\u59733\u8FD1\u5BB3\u7F9E"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -150,7 +152,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u75371(1)"
+      - "\u75371_\u5E73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -166,7 +168,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u75371\u8FD1(1)"
+      - "\u75371\u8FD1_\u5E73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -182,7 +184,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u75372(1)"
+      - "\u75372\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -198,7 +200,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u75372\u8FD1(1)"
+      - "\u75372\u8FD1\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -214,7 +216,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u75373(1)"
+      - "\u75373\u5BB3\u7F9E"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -230,7 +232,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u75373\u8FD1(1)"
+      - "\u75373\u8FD1\u5BB3\u7F9E"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -246,7 +248,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u914D1(1)"
+      - "\u914D1_\u5E73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -262,7 +264,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u914D1\u8FD1(1)"
+      - "\u914D1\u8FD1_\u5E73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -278,7 +280,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u914D2(1)"
+      - "\u914D2\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -294,7 +296,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u914D2\u8FD1(1)"
+      - "\u914D2\u8FD1\u958B\u5FC3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -310,7 +312,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u914D3(1)"
+      - "\u914D3\u751F\u6C23"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -326,13 +328,13 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u914D3\u8FD1(1)"
+      - "\u914D3\u8FD1\u751F\u6C23"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/AVG/Scenarios/AVG.xls:Character
     type: 1
-    textLength: 401
+    textLength: 391
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: bb571552b4b141c4eb45e6983eef3458, type: 3}
   - rows:
