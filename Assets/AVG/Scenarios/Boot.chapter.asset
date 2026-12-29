@@ -127,6 +127,38 @@ MonoBehaviour:
     - rowIndex: 6
       debugIndex: 6
       strings:
+      - "\u59734\u9A5A\u6050"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u59734\u9A5A\u6050"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u59734\u8FD1\u9A5A\u6050"
+      - "\u4E88\u67D2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u59734\u8FD1\u9A5A\u6050"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
       - "\u59733\u8FD1(1)"
       - "\u4E88\u67D2"
       - 
@@ -140,8 +172,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - "\u75371(1)"
       - "\u4F50\u676D"
@@ -156,8 +188,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 10
+      debugIndex: 10
       strings:
       - "\u75371\u8FD1(1)"
       - "\u4F50\u676D"
@@ -172,8 +204,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - "\u75372(1)"
       - "\u4F50\u676D"
@@ -188,8 +220,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - "\u75372\u8FD1(1)"
       - "\u4F50\u676D"
@@ -204,8 +236,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 13
+      debugIndex: 13
       strings:
       - "\u75373(1)"
       - "\u4F50\u676D"
@@ -220,8 +252,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - "\u75373\u8FD1(1)"
       - "\u4F50\u676D"
@@ -236,8 +268,40 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 13
-      debugIndex: 13
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - "\u75374\u9A5A\u6050"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u75374\u9A5A\u6050"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - "\u75374\u8FD1\u9A5A\u6050"
+      - "\u4F50\u676D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u75374\u8FD1\u9A5A\u6050"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
       strings:
       - "\u914D1(1)"
       - "\u856D\u96F6"
@@ -252,8 +316,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 14
-      debugIndex: 14
+    - rowIndex: 18
+      debugIndex: 18
       strings:
       - "\u914D1\u8FD1(1)"
       - "\u856D\u96F6"
@@ -268,8 +332,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 15
-      debugIndex: 15
+    - rowIndex: 19
+      debugIndex: 19
       strings:
       - "\u914D2(1)"
       - "\u856D\u96F6"
@@ -284,8 +348,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 16
-      debugIndex: 16
+    - rowIndex: 20
+      debugIndex: 20
       strings:
       - "\u914D2\u8FD1(1)"
       - "\u856D\u96F6"
@@ -300,8 +364,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 17
-      debugIndex: 17
+    - rowIndex: 21
+      debugIndex: 21
       strings:
       - "\u914D3(1)"
       - "\u856D\u96F6"
@@ -316,8 +380,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 18
-      debugIndex: 18
+    - rowIndex: 22
+      debugIndex: 22
       strings:
       - "\u914D3\u8FD1(1)"
       - "\u856D\u96F6"
@@ -334,7 +398,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/AVG/Scenarios/AVG.xls:Character
     type: 1
-    textLength: 391
+    textLength: 439
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: bb571552b4b141c4eb45e6983eef3458, type: 3}
   - rows:
